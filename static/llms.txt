@@ -18,11 +18,11 @@ Farid Bouchdak is a public-private partnership (PPP) advisor with experience acr
 
 ## Projects
 
-- [P3nomads](https://p3nomads.com) — PPP training platform, active
-- [Afdeling ICT](https://afdeling-ict.nl) — IT advisory, rebranding
-- [Ask Founders Anything](https://askfoundersanything.com) — in development
-- [Le Goggles](https://legoggles.com) — in development
-- [StickyNotes](https://stickynotes.club) — asset
+- [P3nomads](https://p3nomads.com) — PPP advisory: bringing partners together to realise international infrastructure projects
+- [Afdeling ICT](https://afdeling-ict.nl) — managed IT services and websites for Dutch SMEs
+- [Afdeling AI](https://afdeling.ai) — AI workers as a managed subscription for SMEs
+- [StickyNotes](https://stickynotes.club) — web app for capturing ideas
+- [Mizan](https://mizan.day) — puzzle app with a puzzle booklet
 - [Bouchdak.com](https://bouchdak.com) — redirects to faridbouchdak.com
 
 ## Contact
