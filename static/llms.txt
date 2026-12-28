@@ -23,6 +23,7 @@ Farid Bouchdak is a public-private partnership (PPP) advisor with experience acr
 - [Afdeling AI](https://afdeling.ai) — AI workers as a managed subscription for SMEs
 - [StickyNotes](https://stickynotes.club) — web app for capturing ideas
 - [Mizan](https://mizan.day) — puzzle app with a puzzle booklet
+- [Awrad](https://awrad.day) — privacy-first tracker for recurring Islamic habits
 - [Bouchdak.com](https://bouchdak.com) — redirects to faridbouchdak.com
 
 ## Contact

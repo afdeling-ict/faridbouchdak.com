@@ -95,16 +95,28 @@ faridbouchdak/
 
 ---
 
-## Andere domeinen — strategie (nog niet uitgevoerd)
+## Andere domeinen (stand 28 december 2026)
 
-| Domein | Status | Plan |
+Op de homepage (NL + EN) en in `llms.txt`, in deze volgorde:
+
+| Domein | Status | Toelichting |
 |---|---|---|
-| `p3nomads.com` | Actief, revenue | Prijs verhogen naar €750-950, in-company variant toevoegen (€4.500-6.500), "884 days" counter verwijderen |
-| `afdeling-ict.nl` | Rebranding bezig (apart Claude project) | Vaste maandpakketten introduceren |
-| `askfoundersanything.com` | Shell, waitlist | Beslissing vereist: bouwen (Claude API integreren) óf verkopen als domein |
-| `legoggles.com` | Skeleton | Affiliate SEO — VR niche, Amazon/Bol.com affiliate |
-| `stickynotes.club` | Actief | Live domein — in gebruik op de site |
+| `p3nomads.com` | Actief | PPP-advies; partners samenbrengen voor internationale infrastructuurprojecten. Nieuwe site in de maak (aparte projectmap), oude site staat nog live |
+| `afdeling-ict.nl` | Actief | IT-beheer en websites voor mkb. Vernieuwde site live sinds 22 december 2026 |
+| `afdeling.ai` | Actief | AI-werknemers als abonnement voor mkb |
+| `stickynotes.club` | Actief | Webapp om ideeën vast te leggen, met betaalde abonnementen |
+| `mizan.day` | Actief | Puzzelapp met puzzelboekje, gelanceerd december 2026. Niet `mizan.app` |
+| `awrad.day` | Actief | Awrad: privacygerichte tracker voor terugkerende islamitische gewoonten. Toegevoegd op 28 december 2026 |
+
+Niet op de site:
+
+| Domein | Status | Toelichting |
+|---|---|---|
+| `askfoundersanything.com` | Geparkeerd | Van de site gehaald op 28 december 2026 |
+| `legoggles.com` | Geparkeerd | Van de site gehaald op 28 december 2026 |
 | `bouchdak.com` | E-mail only | Cloudflare Redirect Rule → `faridbouchdak.com` (301, al ingesteld) |
+
+**Bij een wijziging in de projectenlijst:** pas `layouts/index.html`, `layouts/index.en.html` en `static/llms.txt` samen aan, plus de teller (`section-count`) en het cijfer "Digitale projecten" / "Digital projects".
 
 ---
 
@@ -118,8 +130,9 @@ faridbouchdak/
 
 ## Openstaande taken
 
-1. **askfoundersanything.com** beslissing nemen: bouwen (Claude API integreren) óf verkopen als domein
-2. **p3nomads.com** prijsstrategie doorvoeren — prijs verhogen naar €750-950, in-company variant toevoegen (€4.500-6.500)
+1. Nieuwe site `p3nomads.com` live zetten (aparte projectmap)
+2. Cijfers controleren: 9 landen, 35 aanbestedingen, 612 deelnemers (voorlopig ongewijzigd gelaten)
+3. Later: nieuwe notitie, bijvoorbeeld over de lancering van Mizan (NL + EN)
 
 ---
 
