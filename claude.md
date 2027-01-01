@@ -116,7 +116,7 @@ Niet op de site:
 | `legoggles.com` | Geparkeerd | Van de site gehaald op 28 december 2026 |
 | `bouchdak.com` | E-mail only | Cloudflare Redirect Rule → `faridbouchdak.com` (301, al ingesteld) |
 
-**Bij een wijziging in de projectenlijst:** pas `layouts/index.html`, `layouts/index.en.html` en `static/llms.txt` samen aan, plus de teller (`section-count`) en het cijfer "Digitale projecten" / "Digital projects".
+**Bij een wijziging in de projectenlijst:** pas `layouts/index.html`, `layouts/index.en.html` en `static/llms.txt` samen aan, plus de teller (`section-count`) en het cijfer "Digitale projecten" / "Digital projects". De projectnamen staan ook in het blok "Rode draad" / "Common thread" op beide homepages.
 
 ---
 
@@ -133,6 +133,7 @@ Niet op de site:
 1. Nieuwe site `p3nomads.com` live zetten (aparte projectmap)
 2. Cijfers controleren: 9 landen, 35 aanbestedingen, 612 deelnemers (voorlopig ongewijzigd gelaten)
 3. Later: nieuwe notitie, bijvoorbeeld over de lancering van Mizan (NL + EN)
+4. Drie conceptnotities afmaken (NL + EN, `draft: true`, 1 januari 2027), translationKeys `ai-risk`, `systems-without-you`, `technology-freedom`. Voor publicatie: alle `[CHECK: ...]` oplossen, `draft: true` verwijderen, datum bijwerken, links toevoegen aan `static/llms.txt`
 
 ---
 

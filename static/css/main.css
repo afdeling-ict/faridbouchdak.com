@@ -178,6 +178,13 @@ nav.scrolled {
   color: var(--mid);
 }
 
+.hero-intro {
+  font-size: 1.125rem;
+  line-height: 1.65;
+  max-width: 62ch;
+  margin-bottom: var(--space-lg);
+}
+
 .hero-meta {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
@@ -232,6 +239,49 @@ nav.scrolled {
 
 .statement-text strong {
   font-weight: 700;
+}
+
+/* =========================================
+   PIJLERS
+   ========================================= */
+
+.pillars {
+  padding: var(--space-xl) var(--space-md);
+  border-bottom: 1px solid var(--rule);
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+.pillar {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--rule);
+  padding-top: var(--space-md);
+}
+
+.pillar-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin-bottom: var(--space-sm);
+}
+
+.pillar-text {
+  max-width: 38ch;
+  margin-bottom: var(--space-md);
+}
+
+.pillar-projects {
+  margin-top: auto;
+  font-size: 0.75rem;
+  color: var(--mid);
 }
 
 /* =========================================
@@ -554,6 +604,25 @@ footer .tagline {
 
   .statement-text {
     font-size: clamp(1.2rem, 3vw, 1.75rem);
+  }
+
+  /* Pijlers */
+  .hero-intro {
+    font-size: 1rem;
+    margin-bottom: var(--space-md);
+  }
+
+  .pillars {
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .pillars-grid {
+    grid-template-columns: 1fr;
+    margin-top: var(--space-md);
+  }
+
+  .pillar-text {
+    margin-bottom: var(--space-xs);
   }
 
   /* Stats */
@@ -968,6 +1037,22 @@ footer .tagline {
 .post-body em {
   font-style: italic;
 }
+
+.post-body a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.post-body a:hover { color: var(--mid); }
+
+.post-body ul,
+.post-body ol {
+  margin: 0 0 1.5rem;
+  padding-left: 1.75rem;
+}
+
+.post-body li { margin-bottom: 0.5rem; }
 
 .post-body hr {
   border: none;
