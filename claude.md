@@ -41,11 +41,13 @@ faridbouchdak/
 │   ├── nl/                                # contentDir voor NL (default taal)
 │   │   ├── _index.md
 │   │   └── posts/
+│   │       ├── _index.md                         # Titel van het overzicht ("Notities")
 │   │       ├── waarom-ik-twee-werelden-bouw.md   # translationKey: "two-worlds"
 │   │       └── p3nomads-het-verhaal.md           # translationKey: "p3nomads-story"
 │   └── en/                                # contentDir voor EN
 │       ├── _index.md
 │       └── posts/
+│           ├── _index.md                         # Titel van het overzicht ("Notes")
 │           ├── why-i-build-in-two-worlds.md      # translationKey: "two-worlds"
 │           └── p3nomads-the-story.md             # translationKey: "p3nomads-story"
 ├── layouts/
@@ -56,6 +58,7 @@ faridbouchdak/
 │   ├── posts/
 │   │   ├── list.html                      # Blogoverzicht NL + EN (één template, i18n)
 │   │   └── single.html                   # Artikelpagina NL + EN (één template, i18n + .Translations)
+│   ├── 404.html                           # Foutpagina NL + EN (i18n); zonder dit bestand toont Cloudflare de homepage
 │   ├── index.en.html                      # Homepage EN template (zelfde opbouw als index.html, via baseof.html)
 │   └── partials/
 │       ├── nav.html                       # Nav NL + EN (één partial, taaldetectie + .Translations)

@@ -1,0 +1,10 @@
+{{ define "main" }}
+<section class="post">
+  <div class="post-meta-top">
+    <a href="{{ if eq .Language.Lang "en" }}/en/{{ else }}/{{ end }}" class="post-back">← Home</a>
+    <a href="{{ if eq .Language.Lang "en" }}/en/posts/{{ else }}/posts/{{ end }}" class="post-back">{{ i18n "all_notes" }} →</a>
+  </div>
+  <h1 class="post-title">{{ i18n "not_found" }}</h1>
+  <p class="post-description">{{ i18n "not_found_text" }}</p>
+</section>
+{{ end }}

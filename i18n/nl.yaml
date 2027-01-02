@@ -10,3 +10,7 @@
   translation: "Read in English →"
 - id: tagline
   translation: "Infrastructuur bouwen, fysiek en digitaal."
+- id: not_found
+  translation: "Deze pagina bestaat niet"
+- id: not_found_text
+  translation: "Misschien is de link verouderd of zit er een typfout in het adres."

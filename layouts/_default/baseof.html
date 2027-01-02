@@ -54,7 +54,7 @@
   <link rel="stylesheet" href="/css/main.css" />
 
   <!-- Title -->
-  <title>{{ if .IsHome }}{{ .Site.Title }} | {{ .Site.Params.description }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+  <title>{{ if .IsHome }}{{ .Site.Title }} | {{ .Site.Params.description }}{{ else if eq .Kind "404" }}{{ i18n "not_found" }} | {{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
 
   <!-- Schema.org JSON-LD -->
   {{ if .IsHome }}

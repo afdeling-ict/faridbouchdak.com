@@ -10,3 +10,7 @@
   translation: "Lees in het Nederlands →"
 - id: tagline
   translation: "Building infrastructure, physical and digital."
+- id: not_found
+  translation: "This page does not exist"
+- id: not_found_text
+  translation: "The link may be out of date, or there may be a typo in the address."
