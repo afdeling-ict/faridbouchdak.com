@@ -54,7 +54,7 @@
   <link rel="stylesheet" href="/css/main.css" />
 
   <!-- Title -->
-  <title>{{ if .Title }}{{ .Title }} — {{ end }}{{ .Site.Title }}</title>
+  <title>{{ if .IsHome }}{{ .Site.Title }} | {{ .Site.Params.description }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
 
   <!-- Schema.org JSON-LD -->
   {{ if .IsHome }}

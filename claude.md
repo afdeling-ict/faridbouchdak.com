@@ -56,7 +56,7 @@ faridbouchdak/
 │   ├── posts/
 │   │   ├── list.html                      # Blogoverzicht NL + EN (één template, i18n)
 │   │   └── single.html                   # Artikelpagina NL + EN (één template, i18n + .Translations)
-│   ├── index.en.html                      # Homepage EN (standalone HTML, Hugo multilingual lookup)
+│   ├── index.en.html                      # Homepage EN template (zelfde opbouw als index.html, via baseof.html)
 │   └── partials/
 │       ├── nav.html                       # Nav NL + EN (één partial, taaldetectie + .Translations)
 │       ├── footer.html                    # Footer NL + EN (i18n tagline)
